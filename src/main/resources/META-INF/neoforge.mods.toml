@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "MIT"
+
+[[mods]]
+    modId = "foodcooldown"
+    version = "${mod_version}"
+    displayName = "Food Cooldown"
+    description = "Adds configurable cooldowns to food items."
+    authors = "picono435"
+
+[[dependencies.foodcooldown]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "${neo_version_range}"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.foodcooldown]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "${minecraft_version_range}"
+    ordering = "NONE"
+    side = "BOTH"
